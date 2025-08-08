@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio-Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/724338032c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <ul id="sidemenu">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#expertice">Expertice</a></li>
+                <li><a href="#projects">Hobby Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick=closemenu()></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick=openmenu()></i>
+        </nav>
+        <div class="header-text">
+            <h1>Hi, my name is<br><span>Nikhil Parasar!</span></h1>
+        </div>
+    </div>
+</div>
+<!-- ---------------about--------------- -->
+<div id="about">
+    <div class="container">
+        <div class="info-col">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+                I'm a 20-year-old B.Tech student specializing in Artificial Intelligence and Machine Learning. 
+                I'm passionate about exploring the ever-evolving tech world and constantly eager to learn new technologies.
+                 As a curious problem-solver, I enjoy tackling challenges through logical thinking and innovation. 
+                 I'm committed to building a strong foundation in AI and striving to contribute meaningfully to real-world tech solutions.
+
+
+            </p>
+        </div> 
+    </div>
+</div>
+<!-- ---------------experience--------------- -->
+<div id="experience">
+    <div class="container">
+        <div class="info-col">
+            <h1 class="sub-title">Experience</h1>
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('work')">Work</p>
+                
+            </div>
+            <div class="tab-contents active-tab" id="work">
+                <div class="content-style">
+                    <h2>Web developer intern at CODSOFT</h2>
+                    <h3>July 2025 - present</h3>
+                    <p>
+                        I work with HTML,CSS and Javascript
+                    </p>
+                </div>
+                
+        </div> 
+    </div>
+</div>
+<!-- ---------------expertice--------------- -->
+<div id="expertice">
+    <div class="container">
+        <div class="info-col">
+            <h1 class="sub-title">Expertice</h1>
+            <div class="content-style">
+                <h2>Computer stuff</h2>
+                <p>
+                    Languages:  Java, HTML, CSS, JavaScript, C, C++
+                </p>
+                <p>
+                    Tools: Git, Github, VS Code
+                </p>
+                
+            </div>
+            <div class="content-style">
+                <h2>Languages</h2>
+                <p>
+                    Hindi
+                </p>
+                <p>
+                    English: fluently
+                </p>
+                <p>
+                    German: Basics
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ---------------projects--------------- -->
+<div id="projects">
+    <div class="container">
+        <h1 class="sub-title">Hobby Projects</h1>
+        <div class="projects-list">
+            <div class="project">
+                <img src="project2.png">
+                <div class="layer">
+                    <h3>Landing Page</h3>
+                    <p>
+                    I decided to build a Portfolio.
+                    The code is written in HTML,CSS.
+                    </p>
+                    
+                </div>
+            </div>
+            <div class="project">
+                <img src="project1.png">
+                <div class="layer">
+                    <h3>Calculator</h3>
+                    <p>
+                    Wanted to learn HTML, CSS, and JavaScript. The result -> this web page.
+                    </p>
+                </div>
+            </div>
+            
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ---------------contact--------------- -->
+<div id="contact">
+    <div class="container">
+        <div class="contact-col">
+            <h1 class="sub-title">Contact me</h1>
+            <p><i class="fa-solid fa-paper-plane"></i>nikhilparasar732@gmail.com</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/nikhil-parasar-954127328/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/imnikhilcoder"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <a href="Nikhil_Parasar_Resume.pdf" download class="btn">Download CV (no)</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links")
+    var tabcontents = document.getElementsByClassName("tab-contents")
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+</script>
+<footer class="text-center p-4 bg-black text-white">
+        <p>&copy; Made with ❤️ Nikhil July 2025.</p>
+    </footer>
+
+</body>
+</html>
